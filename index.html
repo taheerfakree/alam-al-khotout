@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><meta name="description" content="عالم الخطوط المميزة - أرقام آسيا سيل المميزة">
+<title>عالم الخطوط المميزة | آسيا سيل</title>
+<style>
+:root{--bg:#090909;--panel:#15130f;--gold:#e3bd6d;--gold2:#a77a2b;--muted:#b4a687;--line:#5e4926}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7edda;font-family:Tahoma,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{background:radial-gradient(ellipse at 50% 0,#493519,#100f0c 65%);border-bottom:1px solid var(--line);text-align:center;padding:28px 12px 20px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold)}.brand{font-family:Georgia,serif;font-size:clamp(27px,5vw,43px);font-weight:900;color:#f2d38a;margin:10px 0}.rule{height:1px;max-width:260px;margin:14px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}.navbtn,.secondary{border:1px solid var(--line);background:#201b11;color:#e9ce8f;border-radius:8px;padding:10px 15px}.navbtn.active,.primary{background:linear-gradient(135deg,#f2d58a,#a87925);color:#171109;border:0;font-weight:bold;border-radius:8px;padding:11px 17px}
+.hero{text-align:center;padding:52px 8px 42px}.hero h1{font-size:clamp(29px,6vw,48px);line-height:1.5;margin:10px 0}.gold{color:var(--gold)}.muted{color:var(--muted);line-height:1.9}.hero p{font-size:14px}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 15px}.section-title h2{font-size:22px;margin:0}
+input{background:#090909;border:1px solid var(--line);color:#fff;border-radius:8px;padding:12px;width:100%;outline:none}input:focus{border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px}.card,.panel{background:linear-gradient(145deg,#1d1a12,#0e0e0c);border:1px solid #735a2b;border-radius:13px;padding:19px}.card{text-align:center}.tag{font-size:10px;letter-spacing:2px;color:var(--gold)}.number{direction:ltr;text-align:center;font-size:clamp(23px,4vw,30px);font-weight:900;letter-spacing:2px;color:#f4d17b;margin:16px 0}.price{font-size:18px;font-weight:bold;margin:12px 0 17px}.order{display:block;text-decoration:none;width:100%;text-align:center}
+.contact{margin:28px 0;padding:25px;text-align:center}.hidden{display:none!important}
+footer{text-align:center;padding:25px 12px;margin-top:35px;border-top:1px solid var(--line);background:#11100c;color:var(--muted);font-size:12px}
+.admin{max-width:760px;margin:25px auto}.panel{margin:15px 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:7px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.rowitem{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px 0}.small{font-size:12px}.danger{border-color:#8b4940;color:#f0a49a}.notice{font-size:12px;color:var(--muted);margin-top:10px;min-height:18px}
+@media(max-width:600px){.fields{grid-template-columns:1fr}.hero{padding:35px 5px}.wrap{padding:0 13px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">ASIA CELL · PREMIUM NUMBERS</div>
+ <div class="brand">عالم الخطوط المميزة</div><div class="rule"></div>
+ <div class="muted small">أرقام استثنائية .. لتميز لا يشبه أحداً</div>
+ <nav><button class="navbtn active" id="homeTab">الرئيسية</button><button class="navbtn" id="adminTab">إدارة المتجر</button></nav>
+</header>
+<main class="wrap">
+<section id="shop">
+ <div class="hero"><div class="eyebrow">THE LUXURY COLLECTION</div><h1>رقمك المميز<br><span class="gold">عنوان أناقتك</span></h1><p class="muted">اكتشف مجموعة مختارة من أرقام آسيا سيل المميزة<br>واختر الرقم الذي يعبر عن شخصيتك.</p><a href="#numbers" class="primary" style="display:inline-block;text-decoration:none;margin-top:12px">اكتشف الأرقام</a></div>
+ <div class="section-title" id="numbers"><h2>الأرقام المتاحة</h2><span class="muted small" id="total"></span></div>
+ <input id="search" placeholder="ابحث عن رقم مميز..." aria-label="ابحث عن رقم">
+ <div class="grid" id="products" style="margin-top:15px"></div><p class="muted hidden" id="empty">لا توجد أرقام مطابقة للبحث حالياً.</p>
+ <div class="panel contact"><h2 class="gold">هل تبحث عن رقم خاص؟</h2><p class="muted">تواصل معنا للاستفسار عن الأرقام المتوفرة والأسعار.</p><a class="primary" id="generalWA" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a></div>
+</section>
+<section id="admin" class="admin hidden">
+ <h2 class="gold">لوحة إدارة المتجر</h2><p class="muted small">الدخول مخصص لإدارة عالم الخطوط المميزة.</p>
+ <div class="panel" id="loginPanel"><h3>تسجيل دخول الإدارة</h3><div class="field"><label>اسم المستخدم</label><input id="username" autocomplete="username" value="Taheer"></div><div class="field" style="margin-top:12px"><label>كلمة المرور</label><input id="password" type="password" autocomplete="current-password" placeholder="أدخل كلمة المرور"></div><div class="actions"><button class="primary" id="login">دخول</button></div><div class="notice" id="loginMsg"></div></div>
+ <div id="dashboard" class="hidden">
+  <div class="panel"><h3 class="gold">المساعد الذكي لإدارة المتجر</h3><p class="muted small">اكتب أمراً بالعربية، راجع الإجراء المقترح ثم أكّده قبل التنفيذ.</p><input id="assistantCommand" placeholder="مثال: أضف الرقم 07770001111 بسعر مليونين ونصف"><div class="actions"><button class="primary" id="interpretCommand">فهم الأمر</button></div><div class="notice" id="assistantPreview"></div><div class="actions"><button class="primary hidden" id="confirmCommand">تأكيد التنفيذ</button><button class="secondary hidden" id="cancelCommand">إلغاء</button></div></div>
+  <div class="panel"><h3 id="formTitle">إضافة رقم جديد</h3><div class="fields"><div class="field"><label>رقم آسيا سيل</label><input id="number" inputmode="numeric" placeholder="مثال: 07700000000"></div><div class="field"><label>السعر بالدينار العراقي</label><input id="price" type="number" min="1" placeholder="1500000"></div></div><div class="actions"><button class="primary" id="save">إضافة الرقم</button><button class="secondary hidden" id="cancel">إلغاء</button></div><div class="notice" id="formMsg"></div></div>
+  <div class="panel"><div class="section-title"><h3>إدارة الأرقام</h3><button class="secondary small" id="logout">تسجيل الخروج</button></div><div id="manage"></div></div>
+ </div>
+</section>
+</main>
+<footer><div class="gold" style="font-weight:bold;font-size:18px">عالم الخطوط المميزة</div><p>جميع الحقوق محفوظة © <span id="year"></span></p><span>متجر متخصص بالأرقام المميزة</span></footer>
+<script>
+const $=id=>document.getElementById(id);let products=[],editing=null,wa="9647711667730";
+const money=n=>Number(n).toLocaleString("en-US")+" د.ع";
+async function api(url,opts={}){const r=await fetch(url,{headers:{"Content-Type":"application/json"},...opts});let d={};try{d=await r.json()}catch{}if(!r.ok)throw Error(d.error||"حدث خطأ");return d}
+function showTab(which){$("shop").classList.toggle("hidden",which!=="shop");$("admin").classList.toggle("hidden",which!=="admin");$("homeTab").classList.toggle("active",which==="shop");$("adminTab").classList.toggle("active",which==="admin")}
+$("homeTab").onclick=()=>showTab("shop");$("adminTab").onclick=()=>showTab("admin");
+async function loadProducts(){try{products=await api("/api/products");renderProducts()}catch{$("products").innerHTML='<p class="muted">تعذر تحميل الأرقام. يرجى المحاولة لاحقاً.</p>'}}
+function renderProducts(){const q=$("search").value.trim();const list=products.filter(p=>p.number.includes(q));$("total").textContent=`${products.length} أرقام`; $("products").innerHTML=list.map(p=>{const msg=encodeURIComponent(`مرحباً، أرغب بشراء الرقم ${p.number} بسعر ${money(p.price)} من عالم الخطوط المميزة.`);return `<article class="card"><div class="tag">PREMIUM NUMBER</div><div class="rule"></div><div class="number">${p.number}</div><div class="price">${money(p.price)}</div><a class="primary order" href="https://wa.me/${wa}?text=${msg}" target="_blank" rel="noopener">اطلب هذا الرقم عبر واتساب</a></article>`}).join("");$("empty").classList.toggle("hidden",list.length>0)}
+$("search").addEventListener("input",renderProducts);
+async function refreshAdmin(){const list=await api("/api/admin/products");$("manage").innerHTML=list.map(p=>`<div class="rowitem"><div><b style="direction:ltr;display:block">${p.number}</b><span class="gold small">${money(p.price)} · ${p.active?"منشور":"مخفي"}</span></div><div class="actions"><button class="secondary small" data-edit="${p.id}">تعديل</button><button class="secondary danger small" data-delete="${p.id}">حذف</button></div></div>`).join("")||'<p class="muted">لا توجد أرقام.</p>'}
+function loggedIn(){ $("loginPanel").classList.add("hidden");$("dashboard").classList.remove("hidden");refreshAdmin().catch(e=>alert(e.message))}
+$("login").onclick=async()=>{try{await api("/api/login",{method:"POST",body:JSON.stringify({username:$("username").value,password:$("password").value})});$("loginMsg").textContent="";loggedIn()}catch(e){$("loginMsg").textContent=e.message}};
+$("password").addEventListener("keydown",e=>{if(e.key==="Enter")$("login").click()});
+$("logout").onclick=async()=>{await api("/api/logout",{method:"POST"});$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden");$("password").value=""};
+function resetForm(){editing=null;$("number").value="";$("price").value="";$("formTitle").textContent="إضافة رقم جديد";$("save").textContent="إضافة الرقم";$("cancel").classList.add("hidden")}
+$("cancel").onclick=resetForm;
+$("save").onclick=async()=>{const number=$("number").value.trim(),price=Number($("price").value);try{if(editing)await api("/api/admin/products/"+editing,{method:"PUT",body:JSON.stringify({number,price,active:true})});else await api("/api/admin/products",{method:"POST",body:JSON.stringify({number,price})});$("formMsg").textContent="تم حفظ البيانات.";resetForm();await refreshAdmin();await loadProducts()}catch(e){$("formMsg").textContent=e.message}};
+$("manage").addEventListener("click",async e=>{const edit=e.target.closest("[data-edit]"),del=e.target.closest("[data-delete]");try{if(edit){const p=(await api("/api/admin/products")).find(x=>x.id===Number(edit.dataset.edit));if(!p)return;editing=p.id;$("number").value=p.number;$("price").value=p.price;$("formTitle").textContent="تعديل الرقم";$("save").textContent="حفظ التعديلات";$("cancel").classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})}if(del&&confirm("هل تريد حذف الرقم نهائياً؟")){await api("/api/admin/products/"+del.dataset.delete,{method:"DELETE"});await refreshAdmin();await loadProducts()}}catch(e){alert(e.message)}});
+let pendingCommand=null;
+function westernDigits(s){return s.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d));}
+function parsePrice(text){let raw=westernDigits(text).replace(/[,،]/g,"").trim();if(/مليونين\s*ونصف/.test(raw))return 2500000;if(/مليون\s*ونصف/.test(raw))return 1500000;if(/نصف\s*مليون/.test(raw))return 500000;if(/مليونين/.test(raw))return 2000000;if(/مليون/.test(raw))return 1000000;let t=raw.replace(/\s/g,"");let m=t.match(/(\d+(?:\.\d+)?)(مليون|ملايين|الف|آلاف)?/);if(!m)return null;let n=Number(m[1]);if(["مليون","ملايين"].includes(m[2]))n*=1000000;else if(["الف","آلاف"].includes(m[2]))n*=1000;return Number.isSafeInteger(n)?n:null;}
+function interpretArabicCommand(raw){const t=westernDigits(raw).replace(/[\s-]/g,"");const nums=(westernDigits(raw).match(/0?7\d{9,10}/g)||[]);if(!nums.length)return null;const number=nums[0];if(/احذف|حذف|امسح|إزالة|الغاء/.test(raw))return {kind:"delete",number};if(/غير|غيّر|عدل|عدّل|تعديل|اجعل|السعر/.test(raw)){const price=parsePrice(raw.replace(number,""));if(price)return {kind:"update",number,price};}
+if(/اضف|أضف|ضيف|إضافة|سجل|سجّل/.test(raw)){const price=parsePrice(raw.replace(number,""));if(price)return {kind:"add",number,price};}
+return null;}
+$("interpretCommand").onclick=async()=>{const cmd=interpretArabicCommand($("assistantCommand").value.trim());pendingCommand=null;$("confirmCommand").classList.add("hidden");$("cancelCommand").classList.add("hidden");if(!cmd){$("assistantPreview").textContent="لم أفهم الأمر. اكتب مثلاً: أضف الرقم 07770001111 بسعر 2500000، أو احذف الرقم 07770001111.";return;}const existing=(await api("/api/admin/products")).find(p=>p.number===cmd.number);if(cmd.kind==="add"&&existing){$("assistantPreview").textContent="هذا الرقم موجود مسبقاً. استخدم أمر تغيير السعر أو الحذف.";return;}if(cmd.kind!=="add"&&!existing){$("assistantPreview").textContent="لم أجد هذا الرقم في مخزون المتجر.";return;}cmd.id=existing?.id;pendingCommand=cmd;const descriptions={add:`إضافة الرقم ${cmd.number} بسعر ${money(cmd.price)}`,update:`تغيير سعر الرقم ${cmd.number} إلى ${money(cmd.price)}`,delete:`حذف الرقم ${cmd.number} نهائياً`};$("assistantPreview").textContent="الإجراء المقترح: "+descriptions[cmd.kind]+". راجع التفاصيل ثم اضغط تأكيد التنفيذ.";$("confirmCommand").classList.remove("hidden");$("cancelCommand").classList.remove("hidden");};
+$("cancelCommand").onclick=()=>{pendingCommand=null;$("confirmCommand").classList.add("hidden");$("cancelCommand").classList.add("hidden");$("assistantPreview").textContent="تم إلغاء الأمر.";};
+$("confirmCommand").onclick=async()=>{if(!pendingCommand)return;const c=pendingCommand;try{if(c.kind==="add")await api("/api/admin/products",{method:"POST",body:JSON.stringify({number:c.number,price:c.price})});if(c.kind==="update")await api("/api/admin/products/"+c.id,{method:"PUT",body:JSON.stringify({number:c.number,price:c.price,active:true})});if(c.kind==="delete")await api("/api/admin/products/"+c.id,{method:"DELETE"});$("assistantPreview").textContent="تم تنفيذ الأمر وتحديث المتجر بنجاح.";$("assistantCommand").value="";pendingCommand=null;$("confirmCommand").classList.add("hidden");$("cancelCommand").classList.add("hidden");await refreshAdmin();await loadProducts();}catch(e){$("assistantPreview").textContent=e.message;}};
+(async()=>{ $("year").textContent=new Date().getFullYear();try{const c=await api("/api/config");wa=c.whatsapp||wa;$("generalWA").href=`https://wa.me/${wa}?text=${encodeURIComponent("مرحباً، أود الاستفسار عن الأرقام المميزة.")}`}catch{}await loadProducts()})();
+</script>
+</body></html>
