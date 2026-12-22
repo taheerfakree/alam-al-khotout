@@ -15,6 +15,45 @@ input{background:#080e1c;border:1px solid #435477;color:#fff;border-radius:13px;
 .contact{margin:28px 0;padding:27px;text-align:center}.hidden{display:none!important}.admin{max-width:760px;margin:25px auto}.panel{margin:15px 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:7px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.rowitem{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px 0}.small{font-size:12px}.danger{border-color:#8b4940;color:#f0a49a}.notice{font-size:12px;color:var(--muted);margin-top:10px;min-height:18px}
 footer{text-align:center;padding:25px 12px;margin-top:35px;border-top:1px solid #344365;background:#050812;color:var(--muted);font-size:12px}
 @media(max-width:600px){.headrow{padding:0 16px}.brandname{font-size:19px}.brandmark{width:47px;height:47px}.fav{padding:9px 13px;font-size:13px}.navbtn{padding:13px 12px;font-size:14px}.hero{padding:39px 4px 20px}.hero p{font-size:15px}.wrap{padding:0 16px}.category-btn{min-height:78px;border-radius:24px;padding:11px 17px}.category-arrow{width:51px;height:51px;flex-basis:51px}.fields{grid-template-columns:1fr}}
+
+/* Premium obsidian & polished gold redesign */
+:root{--bg:#050505;--navy:#101010;--gold:#e8bd62;--cream:#fff0c8;--muted:#b9b1a2;--line:#5b4520}
+html{background:#050505}
+body{background:radial-gradient(ellipse at 50% -18%,#30210b 0%,#11100d 27%,#070707 58%,#030303 100%);background-attachment:fixed;color:#f8f3e8}
+header{background:rgba(5,5,5,.94);backdrop-filter:blur(18px);border-bottom:1px solid rgba(232,189,98,.58);box-shadow:0 12px 38px #0009}
+.brandmark{border:1px solid #f3d48b;border-radius:16px;background:linear-gradient(145deg,#f6d98d 0%,#a87524 38%,#171109 40%,#080706 100%);color:#fff4d6;text-shadow:0 2px 12px #000;font-size:29px;box-shadow:0 0 22px #d5a54435,inset 0 1px #fff8}
+.brandname{color:#fff8e9;letter-spacing:.1px;text-shadow:0 2px 18px #000}
+.brandname span{color:#f1ca76;text-shadow:0 0 16px #d69d3d55}
+.fav{border:1px solid #a77a31;background:linear-gradient(145deg,#17130c,#090807);color:#f4d58e;box-shadow:inset 0 1px #fff2,0 5px 16px #0008}
+.navbtn{color:#c8c0b1;transition:color .2s,border-color .2s}
+.navbtn:hover,.navbtn.active{color:#ffe2a0;border-bottom-color:#edc36e}
+.hero{padding-top:58px;padding-bottom:35px}
+.hero h1{color:#fff8e9;text-shadow:0 5px 28px #000,0 0 28px #d59c3b25;letter-spacing:.2px}
+.gold{color:#f0c66f;text-shadow:0 0 18px #c58c302b}
+.muted{color:#bdb5a7}
+.category-list{gap:14px}
+.category-btn{position:relative;overflow:hidden;min-height:88px;border:1px solid #8e682b;border-radius:20px;background:linear-gradient(112deg,#19150e 0%,#0b0a08 55%,#211808 100%);color:#ffe7b0;box-shadow:0 12px 28px #0009,inset 0 1px #fff2,inset 0 -1px #d49a3b22;transition:transform .2s,border-color .2s,box-shadow .2s}
+.category-btn:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(#fff0bd,#b77a20,#fff0bd);opacity:.8}
+.category-btn:hover,.category-btn:active,.category-btn.selected{transform:translateY(-2px);border-color:#f0ca78;background:linear-gradient(112deg,#2a2111,#100d08 58%,#30210b);box-shadow:0 0 0 1px #e8bd6240,0 14px 32px #000b,0 0 24px #d5a54418}
+.category-arrow{background:linear-gradient(145deg,#fff0b5 0%,#e6bd68 42%,#9b681d 100%);color:#211605;box-shadow:0 3px 14px #d39a3c55,inset 0 1px #fff9;font-weight:900}
+input,textarea{background:linear-gradient(145deg,#11100d,#080807)!important;border:1px solid #6f5427!important;color:#fff4dc!important;box-shadow:inset 0 2px 8px #0008}
+input:focus,textarea:focus{border-color:#f0c66f!important;box-shadow:0 0 0 3px #e8bd6222,inset 0 2px 8px #0008}
+.card,.panel{position:relative;background:linear-gradient(145deg,#1b1710 0%,#100e0b 48%,#080807 100%);border:1px solid #765725;border-radius:19px;box-shadow:0 14px 34px #0009,inset 0 1px #fff2}
+.card:before,.panel:before{content:"";display:block;height:2px;margin:-19px -19px 17px;background:linear-gradient(90deg,transparent,#e9bf69,#fff0b8,#a97827,transparent);opacity:.8}
+.card{transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);border-color:#d5a64d;box-shadow:0 18px 38px #000b,0 0 24px #d5a54418}
+.tag{color:#eac16e;letter-spacing:2.5px}
+.number{color:#fff0c9;text-shadow:0 2px 18px #d59c3b24;font-variant-numeric:tabular-nums}
+.price{color:#f1c76e;text-shadow:0 0 15px #d69d3d25}
+.primary{background:linear-gradient(135deg,#fff0b8 0%,#e9c16b 32%,#bd8730 68%,#f0d48a 100%);color:#211707;border:1px solid #ffe6a1;font-weight:900;box-shadow:0 7px 18px #b77c283d,inset 0 1px #fff9;text-shadow:0 1px #fff5;transition:filter .2s,transform .2s}
+.primary:hover{filter:brightness(1.09);transform:translateY(-1px)}
+.secondary{border:1px solid #8b682f;background:linear-gradient(145deg,#20190e,#0d0b08);color:#f0d18a}
+.section-title h2{color:#fff3d4}
+.contact{border-color:#89662e}
+footer{background:linear-gradient(180deg,#0b0906,#030303);border-top:1px solid #745322;color:#aaa08d}
+footer .gold{color:#edc574}
+@media(max-width:600px){.hero{padding-top:43px}.category-btn{min-height:78px;border-radius:17px}.brandmark{box-shadow:0 0 16px #d5a5442c}}
+
 </style>
 </head>
 <body>
