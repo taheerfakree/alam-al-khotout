@@ -106,4 +106,16 @@ $("cancelCommand").onclick=()=>{pendingCommand=null;$("confirmCommand").classLis
 $("confirmCommand").onclick=async()=>{if(!pendingCommand)return;const c=pendingCommand;try{if(c.kind==="add")await api("/api/admin/products",{method:"POST",body:JSON.stringify({number:c.number,price:c.price})});if(c.kind==="update")await api("/api/admin/products/"+c.id,{method:"PUT",body:JSON.stringify({number:c.number,price:c.price,active:true})});if(c.kind==="delete")await api("/api/admin/products/"+c.id,{method:"DELETE"});$("assistantPreview").textContent="تم تنفيذ الأمر وتحديث المتجر بنجاح.";$("assistantCommand").value="";pendingCommand=null;$("confirmCommand").classList.add("hidden");$("cancelCommand").classList.add("hidden");await refreshAdmin();await loadProducts();}catch(e){$("assistantPreview").textContent=e.message;}};
 (async()=>{ $("year").textContent=new Date().getFullYear();try{const c=await api("/api/config");wa=c.whatsapp||wa;$("generalWA").href=`https://wa.me/${wa}?text=${encodeURIComponent("مرحباً، أود الاستفسار عن الأرقام المميزة.")}`}catch{}await loadProducts()})();
 </script>
-</body></html>
+<section id="about" dir="rtl" style="max-width:900px;margin:35px auto;padding:30px 22px;text-align:center;background:#101010;border:1px solid #8e8b62;border-radius:16px;color:#fff8e9;line-height:2">
+  <h2 style="color:#f0c66f">من نحن</h2>
+  <h3 style="color:#fff8e9">عالم الخطوط المميزة</h3>
+  <p>وجهتك لاختيار الأرقام المميزة</p>
+  <p>عالم الخطوط المميزة متجر متخصص في عرض وبيع أرقام خطوط آسياسيل المميزة في العراق، ونوفر مجموعة متنوعة من الأرقام ذات الأنماط الجميلة والمتناسقة لتناسب مختلف الأذواق والميزانيات.</p>
+  <h3 style="color:#f0c66f">خدماتنا</h3>
+  <p>بيع أرقام آسياسيل المميزة، وتوفير خيارات متنوعة بأسعار مختلفة، مع تسهيل اختيار الرقم المناسب والتواصل لإتمام عملية الشراء عبر واتساب.</p>
+  <h3 style="color:#f0c66f">رؤيتنا ورسالتنا</h3>
+  <p>أن نكون وجهة موثوقة ومميزة في سوق الأرقام المميزة بالعراق، وأن نقدم تجربة شراء سهلة وواضحة تقوم على المصداقية وجودة الخدمة.</p>
+  <p style="color:#f0c66f;font-weight:bold">عالم الخطوط المميزة — رقمك يعكس تميزك.</p>
+</section> 
+</body>
+</html>
